@@ -1,0 +1,29 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 账号密码和密钥（最不能传）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# 虚拟环境（装依赖的文件夹，很大）
+.venv/
+venv/
+env/
+
+# 临时文件、日志、系统垃圾
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# 打包产物
+build/
+dist/
+*.egg-info/
