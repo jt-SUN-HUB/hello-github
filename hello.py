@@ -7,6 +7,6 @@ def greet(name, times=1):
     return "\n".join(messages)
 
 if __name__ == "__main__":
-    print(greet("小明", 2))
+    print(greet("哒哒哒", 2))
     print("-" * 30)
     print(greet("AI 助手"))
