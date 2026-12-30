@@ -1,4 +1,5 @@
 # hello-github
+> 欢迎来到我的第一个 GitHub 练习仓库！
 
 这是我的第一个 GitHub 练习，用来记录从建仓库到提 PR 的完整流程。
 
